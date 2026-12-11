@@ -1,0 +1,5 @@
+{
+  "type": { "sounds": [ { "name": "minecraft:block.note_block.hat", "type": "event" } ] },
+  "advance": { "sounds": [ { "name": "minecraft:ui.button.click", "type": "event" } ] },
+  "choice": { "sounds": [ { "name": "minecraft:ui.button.click", "type": "event" } ] }
+}

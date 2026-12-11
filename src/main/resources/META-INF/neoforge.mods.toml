@@ -1,0 +1,21 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+[[mods]]
+modId="storybook"
+version="${file.jarVersion}"
+displayName="Storybook"
+authors="Community"
+description='''A customizable visual-novel dialogue framework with expressive character portraits, typewriter text, and configurable sounds.'''
+[[dependencies.storybook]]
+modId="neoforge"
+type="required"
+versionRange="[21.1,)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.storybook]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.21.2)"
+ordering="NONE"
+side="BOTH"
